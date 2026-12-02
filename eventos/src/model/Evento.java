@@ -1,4 +1,4 @@
-package main.java.co.edu.ufps.eventos.model;
+package co.edu.ufps.eventos.model;
 
 
 import jakarta.persistence.Entity;

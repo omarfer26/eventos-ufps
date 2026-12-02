@@ -1,4 +1,4 @@
-public package main.java.co.edu.ufps.eventos.repository;
+public package co.edu.ufps.eventos.repository;
 
 
 import org.springframework.data.jpa.repository.JpaRepository;

@@ -1,4 +1,4 @@
-public package main.java.co.edu.ufps.eventos.controller;
+public package co.edu.ufps.eventos.controller;
 
 
 import main.java.co.edu.ufps.eventos.model.Evento;
